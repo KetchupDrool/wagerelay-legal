@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data management — WageRelay</title>
+<meta name="description" content="How WageRelay stores records on your iPhone, archive versus delete, exports, local storage, uninstall and backup behaviour.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+        <rect width="40" height="40" rx="10" fill="#B8F45B"/>
+        <text x="20" y="26" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#0B3D2E">WR</text>
+      </svg>
+      <span><strong>WageRelay</strong><span>Legal and support · by Tatt Creative</span></span>
+    </a>
+    <nav class="site" aria-label="Legal and support">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="eula.html">EULA</a>
+      <a href="support.html">Support</a>
+      <a href="data-management.html" aria-current="page">Data</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <h1>Data Management</h1>
+    <div class="meta">
+      <span>Developer: Tatt Creative</span>
+      <span>Effective: 14 December 2026</span>
+    </div>
+
+    <p class="lede">WageRelay keeps your records on your iPhone. There is no account and no server copy. This page explains how to manage, keep and remove those records.</p>
+
+    <h2>Where your data lives</h2>
+    <ul>
+      <li><strong>App container:</strong> your main records, stored with SwiftData on the device.</li>
+      <li><strong>App Group container</strong> (<code>group.com.tattcreative.wagerelay</code>): a small snapshot used by widgets and Live Activities, and the Live Activity state.</li>
+      <li><strong>Preferences:</strong> appearance, currency, default job, reminder settings, widget amount visibility and onboarding progress.</li>
+    </ul>
+    <p>The App Group is shared only between WageRelay and its own widget extension.</p>
+    <p>WageRelay has no iCloud sync. If you use iCloud Backup or a computer backup, iOS may include WageRelay in that backup. See “Backup and restore” below.</p>
+
+    <h2>Managing employment records</h2>
+    <p>Open the Employers tab.</p>
+    <ul>
+      <li>Tap an employer to see its jobs.</li>
+      <li>Open a job to edit its title, department, pay grade, pay details, schedule, tax settings and other rules.</li>
+      <li>Mark a job as your primary job to make it the default on the Dashboard.</li>
+      <li>Archive an employer or job when you no longer work there but want the history kept.</li>
+    </ul>
+    <p>Editing an amount creates an effective-dated record. WageRelay keeps the earlier amount for earlier periods, so a past period does not silently change.</p>
+
+    <h2>Archive versus permanent deletion</h2>
+    <p><strong>Archive</strong> keeps every record. An archived job or employer is hidden from everyday lists but stays readable in history and reports. You can restore it.</p>
+    <p><strong>Delete</strong> removes records permanently. WageRelay shows a confirmation that states what will be removed. Read it before you confirm. A deleted job cannot be restored from inside the app.</p>
+    <p>Delete an employer only when you want all of its jobs and their history removed. If you only want to stop using it, archive it.</p>
+
+    <h2>Deleting shifts and paychecks</h2>
+    <ul>
+      <li>Open a shift and use its delete control.</li>
+      <li>Open a paycheck and use its delete control.</li>
+      <li>Deleting a shift does not delete a paycheck, and deleting a paycheck does not touch your shifts or estimates.</li>
+      <li>If a shift is running, clock out before you delete the job it belongs to.</li>
+    </ul>
+
+    <h2>Exporting your records</h2>
+    <p>PDF and CSV export is a WageRelay Pro feature. Open Reports, choose a report and a period, then choose Export. The file is created on your device and appears in the iOS share sheet.</p>
+    <ul>
+      <li>You choose the destination. WageRelay does not upload the file.</li>
+      <li>Export before you delete a job or remove the app if you want to keep the records.</li>
+      <li>Check the exported file before you rely on it. A report is a copy of the data at the time it was made.</li>
+    </ul>
+
+    <h2>Local storage limits</h2>
+    <p>WageRelay stores data in the space iOS gives the app. A very large history uses more space and can make some screens slower. Nothing in the app uploads old records to free space. If storage is full, iOS may stop the app from saving; WageRelay shows an error instead of reporting a false success.</p>
+
+    <h2>What uninstalling removes</h2>
+    <p>Removing WageRelay from the iPhone removes:</p>
+    <ul>
+      <li>the app's container and its records;</li>
+      <li>the App Group snapshot and Live Activity state; and</li>
+      <li>the app's preferences and onboarding progress.</li>
+    </ul>
+    <p>It does <strong>not</strong> cancel a Pro purchase. The purchase belongs to your Apple ID and can be restored from the App Store.</p>
+    <p>It may <strong>not</strong> remove a copy held in a device backup. That copy follows the backup's own retention.</p>
+
+    <h2>Backup and restore</h2>
+    <ul>
+      <li>WageRelay does not create backups and does not sync to iCloud.</li>
+      <li>iCloud Backup or a computer backup may include WageRelay's data, depending on your settings and on Apple's behaviour.</li>
+      <li>Restoring a device from a backup can restore the WageRelay records that were in that backup.</li>
+      <li>A restored backup is a point-in-time copy. Records created after the backup are not in it.</li>
+      <li>Tatt Creative cannot restore your records, because it never receives them.</li>
+    </ul>
+    <p>Keep your own exports if the records matter to you.</p>
+
+    <h2>No account registration</h2>
+    <p>WageRelay has no user account, no password and no profile. There is no account to delete and no account deletion request to make. Delete records in the app, or remove the app.</p>
+
+    <h2>Security</h2>
+    <p>Your records are protected by the iOS app sandbox, your device passcode and iOS file protection. WageRelay has no separate password. Anyone who can unlock your iPhone can read the records. Widgets can show amounts on the Lock Screen; turn that off in Settings &gt; Widgets if other people can see your screen.</p>
+
+    <h2>Questions</h2>
+    <p><strong>Tatt Creative</strong><br>Email: <span class="placeholder">[OWNER TO PROVIDE SUPPORT EMAIL]</span></p>
+
+    <h2>Legal documents</h2>
+    <ul>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Service</a></li>
+      <li><a href="eula.html">Apple Standard EULA information</a></li>
+      <li><a href="support.html">Support</a></li>
+    </ul>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="eula.html">Apple EULA</a>
+      <a href="support.html">Support</a>
+      <a href="data-management.html">Data management</a>
+    </nav>
+    <p>WageRelay is developed by Tatt Creative. Static pages: no cookies, no scripts, no tracking.</p>
+  </div>
+</footer>
+</body>
+</html>
