@@ -17,4 +17,4 @@ No scripts, no cookies, no analytics, no external dependencies and no network fo
 Hosted with GitHub Pages.
 
 The documents are drafts written from the shipped app's behaviour and need legal review
-before release. The support email is an owner-provided item.
+before release. The support email is mtcombatmedic@gmail.com.
