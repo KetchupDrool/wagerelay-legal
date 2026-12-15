@@ -1,175 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — WageRelay</title>
-<meta name="description" content="WageRelay Privacy Policy: local SwiftData storage, App Group widgets, optional location, StoreKit purchases, no tracking.">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WageRelay Privacy Policy — WageRelay</title>
+  <meta name="description" content="How WageRelay handles your records, location and notifications.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site">
-  <div class="wrap">
-    <a class="brand" href="index.html">
-      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-        <rect width="40" height="40" rx="10" fill="#B8F45B"/>
-        <text x="20" y="26" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#0B3D2E">WR</text>
-      </svg>
-      <span><strong>WageRelay</strong><span>Legal and support · by Tatt Creative</span></span>
-    </a>
-    <nav class="site" aria-label="Legal and support">
-      <a href="index.html">Home</a>
-      <a href="privacy.html" aria-current="page">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="eula.html">EULA</a>
-      <a href="support.html">Support</a>
-      <a href="data-management.html">Data</a>
-    </nav>
-  </div>
-</header>
-
-<main id="main">
-  <div class="wrap">
-    <h1>Privacy Policy</h1>
-    <div class="meta">
-      <span>Developer: Tatt Creative</span>
-      <span>Effective date: 14 December 2026</span>
-      <span>Last updated: 14 December 2026</span>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="WageRelay legal home">WageRelay</a>
+      <nav class="site-nav" aria-label="Legal documents">
+        <a href="index.html">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="eula.html">Apple EULA</a>
+        <a href="support.html">Support</a>
+        <a href="data-management.html">Data</a>
+      </nav>
     </div>
-
-    <p class="lede">This policy explains what information WageRelay handles, where it is kept, and what leaves your device. It describes the app as shipped. If a future version changes this description, this page will be updated before that version is released.</p>
-
-    <h2>1. Summary</h2>
-    <ul>
-      <li>WageRelay has no user account, no login and no backend server.</li>
-      <li>The employment, shift, wage and paycheck information you enter is stored on your iPhone.</li>
-      <li>Tatt Creative does not receive your records and cannot read them.</li>
-      <li>The app has no analytics, advertising or tracking software.</li>
-      <li>The only network connection the app makes is to Apple, for the optional one-time Pro purchase and for restoring it.</li>
-      <li>Location is optional and is used only when you tap “Detect my state”. Coordinates are discarded immediately.</li>
-      <li>You can delete your records in the app, and removing the app removes its local data.</li>
-    </ul>
-
-    <h2>2. Who is responsible</h2>
-    <p>WageRelay is published by Tatt Creative (“we”, “us”). Tatt Creative is the developer of the app. Contact details are in section 15.</p>
-
-    <h2>3. What the app is for</h2>
-    <p>WageRelay helps you record working hours, calculate earnings from the pay information you enter, estimate tax withholding where WageRelay has verified rules, compare an estimate with the amount you were actually paid, and export your own records.</p>
-
-    <h2>4. Information you enter</h2>
-    <p>WageRelay stores the information you type or select. This can include:</p>
-    <ul>
-      <li><strong>Employer and job details:</strong> employer name, optional department or division, job title, optional pay grade or pay band, and which job you mark as primary.</li>
-      <li><strong>Pay information:</strong> hourly rate, salary, compensation type, pay frequency, pay-period and payday rules, overtime and holiday rules, and effective dates.</li>
-      <li><strong>Work records:</strong> shifts, start and end times, paid and unpaid breaks, paid leave, schedules and shift templates.</li>
-      <li><strong>Earnings and deductions:</strong> tips, bonuses, commissions, reimbursements, adjustments, and fixed or percentage deductions.</li>
-      <li><strong>Paycheck records:</strong> gross pay, net pay, paid hours, pay date and notes you add.</li>
-      <li><strong>Tax settings:</strong> filing status, state and work state, allowances, W-4 step amounts, additional withholding, FICA applicability, local tax amounts you enter, and year-to-date wage figures you supply.</li>
-      <li><strong>Preferences:</strong> appearance, currency, comparison tolerance, default job, widget amount visibility, reminder settings and onboarding progress.</li>
-      <li><strong>Earnings goals:</strong> a target amount you set for a pay period.</li>
-    </ul>
-    <p>This information stays in the app's storage on your device. It is not sent to Tatt Creative.</p>
-
-    <h2>5. Where the information is stored</h2>
-    <p>WageRelay uses Apple's SwiftData framework to store records in two places on your iPhone:</p>
-    <ol>
-      <li><strong>The app's private container.</strong> Your main records live here. Other apps cannot read this container.</li>
-      <li><strong>An App Group container</strong> (<code>group.com.tattcreative.wagerelay</code>). A small read-only snapshot and the Live Activity state live here so the Home Screen widget, the Lock Screen widget, the Dynamic Island and the Live Activity can show your shift and earnings without opening the app.</li>
-    </ol>
-    <p>The App Group is shared only between WageRelay and its own widget extension. It is not shared with other developers or other apps.</p>
-    <p>WageRelay does not use iCloud sync. It does not upload your records to a server.</p>
-
-    <h2>6. Widgets, Live Activities and the Lock Screen</h2>
-    <p>Widgets and Live Activities can show shift state, hours, earnings, payday and goal progress. On the Lock Screen, anyone who can see the screen can see what the widget shows. You can turn earnings amounts off for the Lock Screen in WageRelay's widget settings. That setting is stored on your device.</p>
-
-    <h2>7. Location (optional)</h2>
-    <p>WageRelay offers an optional “Detect my state” control when you set up tax withholding.</p>
-    <ul>
-      <li>Location is requested only after you tap that control. The app does not ask for location at launch, in the background, or while you travel.</li>
-      <li>The app asks for when-in-use permission and requests one approximate location.</li>
-      <li>Apple's geocoding service converts the coordinate into a US state suggestion. The coordinate is used for that request and then discarded. WageRelay does not store your coordinates or a location history.</li>
-      <li>You must confirm the suggested state yourself. WageRelay never changes your tax rules automatically, and it never changes them because you travelled.</li>
-      <li>You can always choose your state by hand. Denying location permission leaves every other feature working.</li>
-      <li>After the state is chosen, all tax calculations run offline.</li>
-    </ul>
-    <p>Apple processes the location and geocoding request under Apple's privacy policy. Tatt Creative does not receive your location.</p>
-
-    <h2>8. Notifications</h2>
-    <p>Shift and payday reminders are local notifications scheduled on your device. They are optional and off until you enable them. Notification content is created on the device. No notification service or server is used. You can change or turn off reminders in WageRelay's settings or in iOS Settings.</p>
-
-    <h2>9. Purchases</h2>
-    <p>WageRelay Pro is a one-time, non-consumable in-app purchase handled by Apple through StoreKit. Apple processes the payment. Tatt Creative does not receive your name, payment card, billing address or Apple ID.</p>
-    <p>To show the price, complete a purchase, restore a purchase or check whether Pro is active, the app exchanges purchase information with Apple. The app stores only a local record that Pro is active and the date it was last checked, so Pro works offline and after a restart. A verified refund or revocation removes that record.</p>
-    <p>Apple's handling of purchase data is described in Apple's privacy policy.</p>
-
-    <h2>10. Exports and sharing</h2>
-    <p>PDF and CSV reports are created on your device. A report leaves the app only when you choose a share destination in the iOS share sheet. You decide what to share and with whom. Tatt Creative does not receive the report.</p>
-
-    <h2>11. No analytics, advertising or tracking</h2>
-    <p>WageRelay contains no analytics SDK, no advertising SDK, no crash-reporting SDK and no tracking technology. It does not create an advertising identifier, does not fingerprint your device and does not track you across apps or websites. The app does not sell or share personal information.</p>
-
-    <h2>12. Other services</h2>
-    <p>The only third-party service the app contacts is Apple, for StoreKit purchases and restores. Apple's own terms and privacy policy apply to that service.</p>
-    <p>The public WageRelay legal and support website is hosted by GitHub Pages. The site is static. It sets no cookies and runs no scripts. GitHub may keep standard web server logs, such as IP addresses, for security and operation, under GitHub's privacy statement.</p>
-
-    <h2>13. Retention</h2>
-    <p>Your records stay on your device until you delete them, delete the app, or erase the device. Tatt Creative holds no copy and has no retention period for your records because it never receives them.</p>
-
-    <h2>14. Deleting your information</h2>
-    <ul>
-      <li><strong>Delete a record:</strong> open the relevant screen and delete the shift, paycheck, earning, deduction, rate or leave entry.</li>
-      <li><strong>Delete a job or employer:</strong> use the delete control. WageRelay asks you to confirm and states what will be removed. Archiving is offered when you want to keep history.</li>
-      <li><strong>Delete everything:</strong> remove the app from your iPhone. iOS removes the app's container and its App Group data. A device backup may still contain an earlier copy until that backup is replaced or deleted; see section 16.</li>
-      <li><strong>There is no account to delete.</strong> WageRelay has no account system.</li>
-    </ul>
-
-    <h2>15. Contact</h2>
-    <p><strong>Tatt Creative</strong><br>Email: <a href="mailto:mtcombatmedic@gmail.com">mtcombatmedic@gmail.com</a></p>
-    <div class="notice">
-      <strong>Owner action</strong>
-      This address must be replaced with a working support email before the app is submitted to the App Store.
+  </header>
+  <main id="main" class="wrap page">
+<h1>WageRelay Privacy Policy</h1>
+<p><strong>Developer:</strong> Tatt Creative <strong>Application:</strong> WageRelay for iPhone <strong>Effective date:</strong> 15 December 2026 <strong>Last updated:</strong> 15 December 2026</p>
+<p>This policy explains what information WageRelay handles, where it is kept, and what leaves your device. It describes the app as shipped. If a future version adds a feature that changes this description, this page will be updated before that version is released.</p>
+<h2>1. Summary</h2>
+<ul><li>WageRelay has no user account, no login and no backend server.</li><li>The employment, shift, wage and paycheck information you enter is stored on your iPhone.</li><li>Tatt Creative does not receive your records and cannot read them.</li><li>The app has no analytics, advertising or tracking software.</li><li>The app has no custom networking code. It contacts Apple only for the optional one-time Pro purchase and restore, for the optional &quot;Detect my state&quot; geocoding request, and for Apple Maps when you view or search the workplace map.</li><li>Location is optional. It is used only when you tap &quot;Detect my state&quot;, or when you turn on Smart Clock Automation and add a workplace. The tax helper reads one approximate location fix for its Apple geocoding request and discards the coordinates at once; saved workplaces and automatic entry records stay on your iPhone.</li><li>You can delete your records in the app, and removing the app removes its local data.</li></ul>
+<h2>2. Who is responsible</h2>
+<p>WageRelay is published by Tatt Creative (&quot;we&quot;, &quot;us&quot;). Tatt Creative is the developer of the app. Contact details are in section 15.</p>
+<h2>3. What the app is for</h2>
+<p>WageRelay helps you record working hours, calculate earnings from the pay information you enter, estimate tax withholding where WageRelay has verified rules, compare an estimate with the amount you were actually paid, and export your own records. Smart Clock Automation, a WageRelay Pro feature, can use saved workplace locations to send a reminder or record an automatic clock-in or clock-out when you opt in.</p>
+<h2>4. Information you enter</h2>
+<p>WageRelay stores the information you type or select. This can include:</p>
+<ul><li><strong>Employer and job details:</strong> employer name, optional department or division, job title, optional pay grade or pay band, and which job you mark as primary.</li><li><strong>Pay information:</strong> hourly rate, salary, compensation type, pay frequency, pay-period and payday rules, overtime and holiday rules, and effective dates.</li><li><strong>Work records:</strong> shifts, start and end times, paid and unpaid breaks, paid leave, schedules and shift templates.</li><li><strong>Earnings and deductions:</strong> tips, bonuses, commissions, reimbursements, adjustments, and fixed or percentage deductions.</li><li><strong>Paycheck records:</strong> gross pay, net pay, paid hours, pay date and notes you add.</li><li><strong>Tax settings:</strong> filing status, state and work state, allowances, W-4 step amounts, additional withholding, FICA applicability, local tax amounts you enter, and year-to-date wage figures you supply.</li><li><strong>Preferences:</strong> appearance, currency, comparison tolerance, default job, widget amount visibility, reminder settings, Smart Clock monitoring choices and onboarding progress.</li><li><strong>Earnings goals:</strong> a target amount you set for a pay period.</li><li><strong>Smart Clock Automation:</strong> saved workplace name, coordinates, area radius, reminder and automation choices, and automatic shift entry details such as the original detected time, the adjusted time and any scheduled end.</li></ul>
+<p>This information stays in the app&#x27;s storage on your device. It is not sent to Tatt Creative.</p>
+<h2>5. Where the information is stored</h2>
+<p>WageRelay uses Apple&#x27;s SwiftData framework to store records in two places on your iPhone:</p>
+<ol><li><strong>The app&#x27;s private container.</strong> Your main records live here, including saved workplaces, Smart Clock Automation choices and automatic shift entry details. Other apps cannot read this container.</li><li><strong>An App Group container</strong> (`group.com.tattcreative.wagerelay`). A small read-only snapshot and the Live Activity state live here so the Home Screen widget, the Lock Screen widget, the Dynamic Island and the Live Activity can show your shift and earnings without opening the app.</li></ol>
+<p>The App Group is shared only between WageRelay and its own widget extension. It is not shared with other developers or other apps.</p>
+<p>WageRelay does not use iCloud sync. It does not upload your records to a server.</p>
+<h2>6. Widgets, Live Activities and the Lock Screen</h2>
+<p>Widgets and Live Activities can show shift state, hours, earnings, payday and goal progress. On the Lock Screen, anyone who can see the screen can see what the widget shows. You can turn earnings amounts off for the Lock Screen in WageRelay&#x27;s widget settings. That setting is stored on your device.</p>
+<h2>7. Location (optional)</h2>
+<p>WageRelay offers two optional location features. The app never asks for location at launch, and denying location permission leaves every other feature working.</p>
+<p><strong>Detect my state (tax withholding).</strong></p>
+<ul><li>Location is requested only after you tap &quot;Detect my state&quot;. The app asks for when-in-use permission and requests one approximate location fix.</li><li>Apple&#x27;s geocoding service converts the coordinate into a US state suggestion. The coordinate is used for that request and then discarded. WageRelay does not store your coordinates or a location history.</li><li>You must confirm the suggested state yourself. WageRelay never changes your tax rules automatically, and it never changes them because you travelled.</li><li>You can always choose your state by hand.</li><li>After the state is chosen, all tax calculations run offline.</li></ul>
+<p><strong>Smart Clock Automation (WageRelay Pro, version 1.1.0 and later).</strong></p>
+<ul><li>Smart Clock Automation is included with the existing lifetime Pro purchase at no extra cost. It is off until you explicitly turn monitoring on for a job and add a workplace. The app asks for when-in-use permission first and for always permission only after you confirm, with an explanation in the app. It does not ask for location at launch.</li><li>WageRelay saves the places you add (a name, the coordinates, an area radius and your reminder and automation choices) on your iPhone. It asks the system for precise location because a 100–500 metre area is too small for approximate location; you can refuse precise location, and the app then explains the limit.</li><li>To set a workplace, you can type coordinates or use the map. The map and address search use Apple Maps. Opening the map sends the map area to Apple to draw it. Searching sends your search text and the map area to Apple and returns matching places. Tatt Creative does not receive your search text, map requests or selected place, and WageRelay keeps no search history. It stores only the place you choose as the workplace.</li><li>While monitoring is on, iPhone lets WageRelay check whether you arrive at or leave a saved workplace, including while the app is not open. This uses the system location service for the places you saved only. WageRelay does not continuously track your location, does not keep a location history, and does not send coordinates to Tatt Creative or any WageRelay server.</li><li>WageRelay keeps the last inside or outside result, a short duplicate-check time, held departure records and minimal posted-notification cleanup records for each saved place, on your iPhone. You can turn monitoring off in the app at any time, which stops the checks and keeps your saved workplaces.</li><li>A location crossing can send a local notification. When you explicitly choose Automatic for arrival or departure and every safety check passes, WageRelay can create a running shift or end the running shift at the adjusted time. Automatic entries and their original detected and adjusted times stay on your iPhone and can be edited or reverted. When timing or eligibility is uncertain, WageRelay sends a confirmation reminder instead. Notification Clock In and Clock Out actions still open WageRelay for explicit confirmation.</li></ul>
+<p>Apple processes location, geocoding and map requests under Apple&#x27;s privacy policy. Tatt Creative does not receive your location, map area or search text.</p>
+<h2>8. Notifications</h2>
+<p>Shift and payday reminders are local notifications scheduled on your device. They are optional and off until you enable them. Notification content is created on the device. No notification service or server is used. You can change or turn off reminders in WageRelay&#x27;s settings or in iOS Settings.</p>
+<p>Smart Clock Automation uses the same local notification service. WageRelay asks for notification permission only when you explicitly turn Smart Clock monitoring on. A reminder or automatic-action notification shows the workplace or job name and whether you arrived or are leaving; it does not include wage amounts or location coordinates. Clock In and Clock Out actions open the app and require your confirmation there; a notification never changes a shift by itself. Only an automatic action you chose in the app, after safety checks pass, can clock you in or out automatically. When monitoring or Pro access ends, or a reminder is no longer applicable, WageRelay removes its own pending and delivered Smart Clock notifications and leaves unrelated app notifications in place.</p>
+<h2>9. Purchases</h2>
+<p>WageRelay Pro is a one-time, non-consumable in-app purchase handled by Apple through StoreKit. Apple processes the payment. Tatt Creative does not receive your name, payment card, billing address or Apple ID.</p>
+<p>To show the price, complete a purchase, restore a purchase or check whether Pro is active, the app exchanges purchase information with Apple. The app stores only a local record that Pro is active and the date it was last checked, so Pro works offline and after a restart. A verified refund or revocation removes that record.</p>
+<p>Apple&#x27;s handling of purchase data is described in Apple&#x27;s privacy policy.</p>
+<h2>10. Exports and sharing</h2>
+<p>PDF and CSV reports are created on your device. A report leaves the app only when you choose a share destination in the iOS share sheet. You decide what to share and with whom. Tatt Creative does not receive the report.</p>
+<h2>11. No analytics, advertising or tracking</h2>
+<p>WageRelay contains no analytics SDK, no advertising SDK, no crash-reporting SDK and no tracking technology. It does not create an advertising identifier, does not fingerprint your device and does not track you across apps or websites. The app does not sell or share personal information.</p>
+<h2>12. Other services</h2>
+<p>WageRelay has no custom networking code, no backend server and no third-party SDKs. It contacts Apple services only: StoreKit, for the optional Pro purchase, restore and entitlement check; Apple&#x27;s geocoding service, for the one-time &quot;Detect my state&quot; request after you tap the button; and Apple Maps, for the workplace map and address search when you open the workplace editor or search for a place. Those requests go to Apple under Apple&#x27;s privacy policy. Tatt Creative does not receive their content.</p>
+<p>When you tap to open a published legal or support page, iOS loads it from GitHub Pages in Safari. The public WageRelay legal and support website is hosted by GitHub Pages. The site is static. It sets no cookies and runs no scripts. GitHub may keep standard web server logs, such as IP addresses, for security and operation, under GitHub&#x27;s privacy statement.</p>
+<h2>13. Retention</h2>
+<p>Your records stay on your device until you delete them, delete the app, or erase the device. Tatt Creative holds no copy and has no retention period for your records because it never receives them.</p>
+<h2>14. Deleting your information</h2>
+<ul><li><strong>Delete a record:</strong> open the relevant screen and delete the shift, paycheck, earning, deduction, rate or leave entry.</li><li><strong>Delete a workplace:</strong> open Smart Clock Automation, then delete the workplace. Its saved place and choices are removed; your jobs, shifts and paychecks do not change.</li><li><strong>Delete an automatic entry:</strong> open the shift and use Revert to remove the automatic shift and its entry, or edit the shift.</li><li><strong>Delete a job or employer:</strong> use the delete control. WageRelay asks you to confirm and states what will be removed. Archiving is offered when you want to keep history.</li><li><strong>Delete everything:</strong> remove the app from your iPhone. iOS removes the app&#x27;s container and its App Group data. A device backup may still contain an earlier copy until that backup is replaced or deleted; see section 16.</li><li><strong>There is no account to delete.</strong> WageRelay has no account system.</li></ul>
+<h2>15. Contact</h2>
+<p>Questions about this policy or about WageRelay&#x27;s privacy practices:</p>
+<p><strong>Tatt Creative</strong> Email: <a href="mailto:mtcombatmedic@gmail.com">mtcombatmedic@gmail.com</a></p>
+<h2>16. Device backups</h2>
+<p>If you back up your iPhone with iCloud Backup or with a computer, iOS may include WageRelay&#x27;s data in that backup. The backup is controlled by you and by Apple or your computer&#x27;s backup software, not by WageRelay. Restoring a backup can restore the WageRelay records that were present when the backup was made. WageRelay itself does not create or manage backups.</p>
+<h2>17. Security</h2>
+<p>WageRelay relies on iOS app sandboxing and the device&#x27;s file protection. Your records are protected by your device passcode and by iOS encryption. The app has no separate password or PIN. Anyone who can unlock your iPhone can open WageRelay and read its records, and widgets can show financial amounts on the Lock Screen unless you turn that off.</p>
+<p>No method of storage is perfectly secure. Keep your device passcode and Apple ID secure, and keep iOS up to date.</p>
+<h2>18. Children</h2>
+<p>WageRelay is a work and earnings record tool intended for adults and older teenagers who are employed. It is not directed to children under 13. Tatt Creative does not knowingly collect information from children, and the app has no mechanism to send information to Tatt Creative.</p>
+<h2>19. Your privacy rights</h2>
+<p>Privacy laws in some places, such as the California Consumer Privacy Act, give people rights to know, access, correct, delete, or limit the use of personal information, and to opt out of its sale or sharing.</p>
+<p>Because WageRelay keeps your records only on your device and Tatt Creative does not receive them, we hold no personal information about you to disclose, correct or delete. You can exercise effective control directly in the app with the delete controls, and by removing the app. WageRelay does not sell or share personal information and does not use it for targeted advertising.</p>
+<p>If you believe a right applies to you and you need help, contact us with the address in section 15.</p>
+<h2>20. International use</h2>
+<p>WageRelay can be used in any country, but its automatic withholding tables cover selected US jurisdictions only. Your records remain on your device wherever you use it. Purchase processing is handled by Apple in your region.</p>
+<h2>21. Changes to this policy</h2>
+<p>We may update this policy when the app changes. The effective date and &quot;last updated&quot; date at the top will change. A material change will be described on this page before the version that makes it applies. Because the app has no account, we cannot send individual notices; check this page when you update the app.</p>
+<hr>
+<p>Effective 15 December 2026. WageRelay is developed by Tatt Creative.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Effective 15 December 2026. WageRelay version 1.1.0. Developed by Tatt Creative.</p>
+      <p>Contact: <a href="mailto:mtcombatmedic@gmail.com">mtcombatmedic@gmail.com</a></p>
     </div>
-
-    <h2>16. Device backups</h2>
-    <p>If you back up your iPhone with iCloud Backup or with a computer, iOS may include WageRelay's data in that backup. The backup is controlled by you and by Apple or your computer's backup software, not by WageRelay. Restoring a backup can restore the WageRelay records that were present when the backup was made. WageRelay itself does not create or manage backups.</p>
-
-    <h2>17. Security</h2>
-    <p>WageRelay relies on iOS app sandboxing and the device's file protection. Your records are protected by your device passcode and by iOS encryption. The app has no separate password or PIN. Anyone who can unlock your iPhone can open WageRelay and read its records, and widgets can show financial amounts on the Lock Screen unless you turn that off.</p>
-    <p>No method of storage is perfectly secure. Keep your device passcode and Apple ID secure, and keep iOS up to date.</p>
-
-    <h2>18. Children</h2>
-    <p>WageRelay is a work and earnings record tool intended for adults and older teenagers who are employed. It is not directed to children under 13. Tatt Creative does not knowingly collect information from children, and the app has no mechanism to send information to Tatt Creative.</p>
-
-    <h2>19. Your privacy rights</h2>
-    <p>Privacy laws in some places, such as the California Consumer Privacy Act, give people rights to know, access, correct, delete, or limit the use of personal information, and to opt out of its sale or sharing.</p>
-    <p>Because WageRelay keeps your records only on your device and Tatt Creative does not receive them, we hold no personal information about you to disclose, correct or delete. You can exercise effective control directly in the app with the delete controls, and by removing the app. WageRelay does not sell or share personal information and does not use it for targeted advertising.</p>
-    <p>If you believe a right applies to you and you need help, contact us with the address in section 15.</p>
-
-    <h2>20. International use</h2>
-    <p>WageRelay can be used in any country, but its automatic withholding tables cover selected US jurisdictions only. Your records remain on your device wherever you use it. Purchase processing is handled by Apple in your region.</p>
-
-    <h2>21. Changes to this policy</h2>
-    <p>We may update this policy when the app changes. The effective date and “last updated” date at the top will change. A material change will be described on this page before the version that makes it applies. Because the app has no account, we cannot send individual notices; check this page when you update the app.</p>
-
-    <h2>22. Legal review note</h2>
-    <p>This draft was written from the app's actual behaviour. It is not legal advice. Before release, have a qualified lawyer review it for your business structure and for the jurisdictions where you distribute the app. In particular, review sections 16 to 19 (backups, security, children and privacy rights) and confirm the support email.</p>
-
-    <p><small>Effective 14 December 2026. WageRelay is developed by Tatt Creative.</small></p>
-  </div>
-</main>
-
-<footer class="site">
-  <div class="wrap">
-    <nav aria-label="Footer">
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms of Service</a>
-      <a href="eula.html">Apple EULA</a>
-      <a href="support.html">Support</a>
-      <a href="data-management.html">Data management</a>
-    </nav>
-    <p>WageRelay is developed by Tatt Creative. Static pages: no cookies, no scripts, no tracking.</p>
-  </div>
-</footer>
+  </footer>
 </body>
 </html>
